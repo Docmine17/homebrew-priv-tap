@@ -1,6 +1,6 @@
 cask "android-studio-linux" do
-  version "2025.3.4.7,panda4-patch1"
-  sha256 "aae8f332f124afd23ca495dc770915a456da7480c8f859e01535ad42fcb4ca06"
+  version "2026.1.1.8,quail1"
+  sha256 "0c1fa4ba3cfabd07e48a90e00a5fa2ea2a82cd5870833dada5b0290c817d83d3"
 
   url "https://dl.google.com/dl/android/studio/ide-zips/#{version.csv.first}/android-studio#{"-#{version.csv.second}" if version.csv.second}-linux.tar.gz"
   name "Android Studio"
